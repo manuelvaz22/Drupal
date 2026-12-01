@@ -22,10 +22,12 @@
         "drupal/core-project-message": "^11.4",
         "drupal/core-recipe-unpack": "^11.4",
         "drupal/core-recommended": "^11.4",
+        "drupal/field_group": "^4.0",
         "drupal/geofield": "^10.3",
         "drupal/login_destination": "^2.0@beta",
         "drupal/login_security": "^2.0",
         "drupal/metatag": "^2.2",
+        "drupal/paragraphs": "^1.23",
         "drupal/pathauto": "^1.15",
         "drupal/seckit": "^2.0",
         "drupal/seo_checklist": "^5.2",
@@ -113,5 +115,8 @@
                 "      composer remove drupal/core-project-message"
             ]
         }
+    },
+    "require-dev": {
+        "drupal/devel": "^5.5"
     }
 }
